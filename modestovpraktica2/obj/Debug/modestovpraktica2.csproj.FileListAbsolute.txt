@@ -1,0 +1,15 @@
+C:\Users\305-1\Desktop\modestovpractica\modestovpraktica2\bin\Debug\modestovpraktica2.exe.config
+C:\Users\305-1\Desktop\modestovpractica\modestovpraktica2\bin\Debug\modestovpraktica2.exe
+C:\Users\305-1\Desktop\modestovpractica\modestovpraktica2\bin\Debug\modestovpraktica2.pdb
+C:\Users\305-1\Desktop\modestovpractica\modestovpraktica2\obj\Debug\MainWindow.g.cs
+C:\Users\305-1\Desktop\modestovpractica\modestovpraktica2\obj\Debug\App.g.cs
+C:\Users\305-1\Desktop\modestovpractica\modestovpraktica2\obj\Debug\modestovpraktica2_MarkupCompile.cache
+C:\Users\305-1\Desktop\modestovpractica\modestovpraktica2\obj\Debug\modestovpraktica2_MarkupCompile.lref
+C:\Users\305-1\Desktop\modestovpractica\modestovpraktica2\obj\Debug\MainWindow.baml
+C:\Users\305-1\Desktop\modestovpractica\modestovpraktica2\obj\Debug\modestovpraktica2.g.resources
+C:\Users\305-1\Desktop\modestovpractica\modestovpraktica2\obj\Debug\modestovpraktica2.Properties.Resources.resources
+C:\Users\305-1\Desktop\modestovpractica\modestovpraktica2\obj\Debug\modestovpraktica2.csproj.GenerateResource.cache
+C:\Users\305-1\Desktop\modestovpractica\modestovpraktica2\obj\Debug\modestovpraktica2.csproj.CoreCompileInputs.cache
+C:\Users\305-1\Desktop\modestovpractica\modestovpraktica2\obj\Debug\modestovpraktica2.exe
+C:\Users\305-1\Desktop\modestovpractica\modestovpraktica2\obj\Debug\modestovpraktica2.pdb
+C:\Users\305-1\Desktop\modestovpractica\modestovpraktica2\obj\Debug\modestovpraktica2.csproj.AssemblyReference.cache
